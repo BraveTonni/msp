@@ -1,9 +1,9 @@
-package msp
+package main
 
 import (
 	"fmt"
 	"log"
-	"msp/internal/domain"
+	"msp/proto/domain"
 
 	"google.golang.org/protobuf/proto"
 )
@@ -20,6 +20,8 @@ func main() {
 	if err != nil {
 		log.Fatal("Marshaling error: ", err)
 	}
+
+	fmt.Println("Serializated:", data)
 
 	// deserialization
 	newUser2 := &domain.User{}
